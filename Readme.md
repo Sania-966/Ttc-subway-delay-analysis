@@ -46,7 +46,7 @@ Where should the TTC focus its effort to reduce the most subway delay minutes? T
 | File | What it is |
 |---|---|
 | [TTC_Case_Study.pdf](TTC_Case_Study.pdf) | Full case study, including the cleaning log and DAX formulas |
-| [TTC delays.pbix](TTC delays.pbix) | Power BI file (opens in Power BI Desktop) |
+| [TTC delays.pbix](TTC%20delays.pbix) | Power BI file (opens in Power BI Desktop) |
 
 ## Data source
 
